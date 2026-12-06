@@ -1,0 +1,2782 @@
+{
+  "base_info": {
+    "end_time": 1796569200,
+    "start_time": 1796565600
+  },
+  "elem_list": [
+    {
+      "author_info": {
+        "name": "鸣薇的小家"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/webcast-cover/7614158584263723827?x-expires=1796587200&x-signature=fFVZSuqE70eKoWW4f41clhTDWC4%3D&from=2622231899",
+        "id": "7716187040865471274",
+        "link": "snssdk1128://live?room_id=7716187040865471274",
+        "title": "新年快乐"
+      },
+      "statistic_info": {
+        "hot_value": 80094
+      }
+    },
+    {
+      "author_info": {
+        "name": "峥峥 王者荣耀（娱乐主播）"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/aweme-avatar/mosaic-legacy_2417f000248977e2f1c5d?x-expires=1796587200&x-signature=WtovmycyVFewoSGaMAV%2FCATQmsY%3D&from=2622231899",
+        "id": "7716174764986714914",
+        "link": "snssdk1128://live?room_id=7716174764986714914",
+        "title": "娱乐主播峥峥！"
+      },
+      "statistic_info": {
+        "hot_value": 33852
+      }
+    },
+    {
+      "author_info": {
+        "name": "CHEN天赐〽️王者荣耀（每晚9点开播）"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/webcast-cover/7713575883294264091?x-expires=1796587200&x-signature=VXBYZpbTx3wsQIpDu2yW4j1y%2BIo%3D&from=2622231899",
+        "id": "7716175551396186930",
+        "link": "snssdk1128://live?room_id=7716175551396186930",
+        "title": "天选之子正式开始！！总决赛正式开始！！"
+      },
+      "statistic_info": {
+        "hot_value": 33201
+      }
+    },
+    {
+      "author_info": {
+        "name": "菲儿  团队招新"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/webcast-cover/7503867233551010623?x-expires=1796587200&x-signature=PkXXJ1dA2t6uBhIh0ygnawgKi%2BM%3D&from=2622231899",
+        "id": "7716175226104138506",
+        "link": "snssdk1128://live?room_id=7716175226104138506",
+        "title": "我来了"
+      },
+      "statistic_info": {
+        "hot_value": 33157
+      }
+    },
+    {
+      "author_info": {
+        "name": "陈泽"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/webcast-cover/7332026077660515107?x-expires=1796587200&x-signature=%2Fl6qN%2Bcku5L3gEPuPYKw44gyb24%3D&from=2622231899",
+        "id": "7716186181226285874",
+        "link": "snssdk1128://live?room_id=7716186181226285874",
+        "title": "陈泽来也"
+      },
+      "statistic_info": {
+        "hot_value": 28761
+      }
+    },
+    {
+      "author_info": {
+        "name": "CC⁹²⁷⁷"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/webcast-cover/7586277326795868982?x-expires=1796587200&x-signature=JNk52PIJRkem4%2F9zC%2FvuzXgiKlc%3D&from=2622231899",
+        "id": "7716159581206055734",
+        "link": "snssdk1128://live?room_id=7716159581206055734",
+        "title": "一张嘴就知道哪儿的"
+      },
+      "statistic_info": {
+        "hot_value": 24466
+      }
+    },
+    {
+      "author_info": {
+        "name": "二饼胡拉"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/webcast-cover/7411405816940776242?x-expires=1796587200&x-signature=G5%2FrJAXB%2BJcvZk%2BnxCSoxZCx6ro%3D&from=2622231899",
+        "id": "7716175968376752931",
+        "link": "snssdk1128://live?room_id=7716175968376752931",
+        "title": "一把二胡P天下"
+      },
+      "statistic_info": {
+        "hot_value": 22170
+      }
+    },
+    {
+      "author_info": {
+        "name": "阿哲"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/webcast-cover/7519473663806819110?x-expires=1796587200&x-signature=slsAQZ4MwjJXHy13WlZlZ%2Frakbc%3D&from=2622231899",
+        "id": "7716174869238926106",
+        "link": "snssdk1128://live?room_id=7716174869238926106",
+        "title": "没大姐放心按"
+      },
+      "statistic_info": {
+        "hot_value": 19004
+      }
+    },
+    {
+      "author_info": {
+        "name": "栗城老三"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/webcast-cover/7052651519380163342?x-expires=1796587200&x-signature=jJPe5LuQIyYbZYWgOyZpILpnE0E%3D&from=2622231899",
+        "id": "7716184888679893775",
+        "link": "snssdk1128://live?room_id=7716184888679893775",
+        "title": "发生什么事了？"
+      },
+      "statistic_info": {
+        "hot_value": 16980
+      }
+    },
+    {
+      "author_info": {
+        "name": "嫄嫄♋️全能唱将🎤"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/webcast-cover/7475936257625918243?x-expires=1796587200&x-signature=BmSx%2BBUhy3t1O6VpmbgrFbdPKgs%3D&from=2622231899",
+        "id": "7716179251480890138",
+        "link": "snssdk1128://live?room_id=7716179251480890138",
+        "title": "0021等你来"
+      },
+      "statistic_info": {
+        "hot_value": 14214
+      }
+    },
+    {
+      "author_info": {
+        "name": "小黑孩Pro 笑点文化"
+      },
+      "base_info": {
+        "cover": "https://p3-sign.douyinpic.com/obj/webcast-cover/7380691844872588058?x-expires=1796587200&x-signature=ac%2BSD35k8MLImSUja6eJOkWX10w%3D&from=2622231899",
+        "id": "7716182576179792678",
+        "link": "snssdk1128://live?room_id=7716182576179792678",
+        "title": "GT集合！整起！"
+      },
+      "statistic_info": {
+        "hot_value": 13369
+      }
+    },
+    {
+      "author_info": {
+        "name": "罗萌笛箫"
+      },
+      "base_info": {
+        "cover": "https://p3-sign.douyinpic.com/obj/webcast-cover/7663836073157053194?x-expires=1796587200&x-signature=SYCD1774xUluv%2B0d4rHTdjrPN4s%3D&from=2622231899",
+        "id": "7716174390542945074",
+        "link": "snssdk1128://live?room_id=7716174390542945074",
+        "title": "烟雨今夕是何夕，谁吹笛在等你"
+      },
+      "statistic_info": {
+        "hot_value": 10286
+      }
+    },
+    {
+      "author_info": {
+        "name": "九紫丹姐17：20"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/webcast-cover/poster-opt-ai-rt/4503654820568366_1788083154248_5dde70a01939.jpg?x-expires=1796587200&x-signature=CW%2BKxMq8zdmM09%2BHxYzGt6jhcAI%3D&from=2622231899",
+        "id": "7716182505392589587",
+        "link": "snssdk1128://live?room_id=7716182505392589587",
+        "title": "抖养院直播间欢迎你"
+      },
+      "statistic_info": {
+        "hot_value": 9764
+      }
+    },
+    {
+      "author_info": {
+        "name": "家具老店板娘"
+      },
+      "base_info": {
+        "cover": "https://p3-sign.douyinpic.com/obj/aweme-avatar/tos-cn-avt-0015_e6d927dda2729d4c0b58a999cb03b4ac?x-expires=1796587200&x-signature=JtaATE7ZAuFZZPJhAg2pw%2BLFXeM%3D&from=2622231899",
+        "id": "7716183011726330674",
+        "link": "snssdk1128://live?room_id=7716183011726330674",
+        "title": "家具老店板娘正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 8032
+      }
+    },
+    {
+      "author_info": {
+        "name": "小好"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/webcast-cover/7558470388074908455?x-expires=1796587200&x-signature=vfNMsaMWJqr0ueawwc0fCcAiOW4%3D&from=2622231899",
+        "id": "7716182534396611338",
+        "link": "snssdk1128://live?room_id=7716182534396611338",
+        "title": "祝我生日快乐"
+      },
+      "statistic_info": {
+        "hot_value": 7936
+      }
+    },
+    {
+      "author_info": {
+        "name": "𝑇.六月⁰⁴⁵¹7号晚7点新电人"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/webcast-cover/7425617702506613554?x-expires=1796587200&x-signature=k%2FZtc5XEmsn9o6CaBE1SnF21lfI%3D&from=2622231899",
+        "id": "7716171799704210239",
+        "link": "snssdk1128://live?room_id=7716171799704210239",
+        "title": "精致虚拟直播"
+      },
+      "statistic_info": {
+        "hot_value": 7870
+      }
+    },
+    {
+      "author_info": {
+        "name": "予晞⁹¹²🍀"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/webcast-cover/7673811695583759130?x-expires=1796587200&x-signature=RXpmcjjPojtBPD6bZifqXEdQI6w%3D&from=2622231899",
+        "id": "7716175142968167203",
+        "link": "snssdk1128://live?room_id=7716175142968167203",
+        "title": "世间万般热闹~不如一份偏爱~予晞静待懂我之人！"
+      },
+      "statistic_info": {
+        "hot_value": 6540
+      }
+    },
+    {
+      "author_info": {
+        "name": "🎄树夏（王者荣耀）"
+      },
+      "base_info": {
+        "cover": "https://p9-sign.douyinpic.com/obj/webcast-cover/7704707066455247643?x-expires=1796587200&x-signature=AS77pxvAom24YShcYUjXppGq9bw%3D&from=2622231899",
+        "id": "7716161305241275163",
+        "link": "snssdk1128://live?room_id=7716161305241275163",
+        "title": "新人女主播、极品温御、国服女野王在线带粉...."
+      },
+      "statistic_info": {
+        "hot_value": 6540
+      }
+    },
+    {
+      "author_info": {
+        "name": "呢喃"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/webcast-cover/7618644665734269702?x-expires=1796587200&x-signature=4R0vL6zzTJC3YXz4CFLksuG9Rcg%3D&from=2622231899",
+        "id": "7716159364939205439",
+        "link": "snssdk1128://live?room_id=7716159364939205439",
+        "title": "内向男低音请你主动点~！"
+      },
+      "statistic_info": {
+        "hot_value": 6540
+      }
+    },
+    {
+      "author_info": {
+        "name": "宇宁solo"
+      },
+      "base_info": {
+        "cover": "https://p3-sign.douyinpic.com/obj/webcast-cover/7674625686723627826?x-expires=1796587200&x-signature=8e6Jpl8e%2BUbdleo60L9vtjW1IMI%3D&from=2622231899",
+        "id": "7716185816518691611",
+        "link": "snssdk1128://live?room_id=7716185816518691611",
+        "title": "欢迎大家走进直播间～"
+      },
+      "statistic_info": {
+        "hot_value": 6167
+      }
+    },
+    {
+      "author_info": {
+        "name": "浪子!(周三，周日，)晚上9.18开播"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/webcast-cover/7680182253973490478?x-expires=1796587200&x-signature=8R%2B%2FQoPJqsQkeq6aosMz95z3K4E%3D&from=2622231899",
+        "id": "7716178267631373075",
+        "link": "snssdk1128://live?room_id=7716178267631373075",
+        "title": "浪子!(周日，一三五)晚上21.30开播正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 5764
+      }
+    },
+    {
+      "author_info": {
+        "name": "小宅不宅🫐"
+      },
+      "base_info": {
+        "cover": "https://p5-sign.douyinpic.com/obj/webcast-cover/7697280624389966626?x-expires=1796587200&x-signature=3Fr4%2Bajz3RlDNfh0Lsaa8XdbPQQ%3D&from=2622231899",
+        "id": "7716188327472384802",
+        "link": "snssdk1128://live?room_id=7716188327472384802",
+        "title": "进来你就赢了"
+      },
+      "statistic_info": {
+        "hot_value": 5664
+      }
+    },
+    {
+      "author_info": {
+        "name": "徐子尧的小迷妹"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/aweme-avatar/tos-cn-avt-0015_c37f78121b46a06971a9280547bee3b6?x-expires=1796587200&x-signature=Rp7TK%2FGR4wMLc0Y6Qk5nzi8iNME%3D&from=2622231899",
+        "id": "7716162786242988840",
+        "link": "snssdk1128://live?room_id=7716162786242988840",
+        "title": "9号出发鹰潭尧尧演出～"
+      },
+      "statistic_info": {
+        "hot_value": 5526
+      }
+    },
+    {
+      "author_info": {
+        "name": "圆妹（东迎软件）"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813c000-ce_oQAAp8iIEEw0vXxfIOioOoCZm93nnAApBCxeA1?x-expires=1796587200&x-signature=Pin6UbNRJDgTzs6Dr9nKAO3sDIU%3D&from=2622231899",
+        "id": "7716171878527978294",
+        "link": "snssdk1128://live?room_id=7716171878527978294",
+        "title": "家政阿姨开直播"
+      },
+      "statistic_info": {
+        "hot_value": 5506
+      }
+    },
+    {
+      "author_info": {
+        "name": "𝑇.澈清𝐜ợ《吻一下》11.30上线"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/webcast-cover/7523933804323719936?x-expires=1796587200&x-signature=%2FK1bH9KpYpklogEs2bqknw581zw%3D&from=2622231899",
+        "id": "7716179324042513206",
+        "link": "snssdk1128://live?room_id=7716179324042513206",
+        "title": "六边形战士"
+      },
+      "statistic_info": {
+        "hot_value": 5328
+      }
+    },
+    {
+      "author_info": {
+        "name": "四月❤️(经典老歌)"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813c000-ce_owAAHihwu4usBriAevDEeJAwweiiEDAIU0JQEs?x-expires=1796587200&x-signature=XgvCNckI4nrsHSseZmdvv9sEQnY%3D&from=2622231899",
+        "id": "7716175087019232010",
+        "link": "snssdk1128://live?room_id=7716175087019232010",
+        "title": "这首歌能牵动你的心吗"
+      },
+      "statistic_info": {
+        "hot_value": 5205
+      }
+    },
+    {
+      "author_info": {
+        "name": "杨思琦（思琦的新衣）新歌上线"
+      },
+      "base_info": {
+        "cover": "https://p3-sign.douyinpic.com/obj/webcast-cover/7714160084397378330?x-expires=1796587200&x-signature=BewtUXHE6XjCNfjomAj%2FbDHvzHY%3D&from=2622231899",
+        "id": "7716170901460372265",
+        "link": "snssdk1128://live?room_id=7716170901460372265",
+        "title": "思琦寻找汕头美食"
+      },
+      "statistic_info": {
+        "hot_value": 5000
+      }
+    },
+    {
+      "author_info": {
+        "name": "江婉妤"
+      },
+      "base_info": {
+        "cover": "https://p9-sign.douyinpic.com/obj/webcast-cover/7705615796139150115?x-expires=1796587200&x-signature=Z1nEgZvS%2BFoMMwtsOqnZvcivfu8%3D&from=2622231899",
+        "id": "7716162626921417510",
+        "link": "snssdk1128://live?room_id=7716162626921417510",
+        "title": "我知道你会来，所以我会等"
+      },
+      "statistic_info": {
+        "hot_value": 5000
+      }
+    },
+    {
+      "author_info": {
+        "name": "玉笛飞声 （笛箫）"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/webcast-cover/7359532988717108022?x-expires=1796587200&x-signature=w21Fuz%2BbkqAckapAKu5%2F2FgSCag%3D&from=2622231899",
+        "id": "7716168208459598655",
+        "link": "snssdk1128://live?room_id=7716168208459598655",
+        "title": "谁家玉笛暗飞声"
+      },
+      "statistic_info": {
+        "hot_value": 4806
+      }
+    },
+    {
+      "author_info": {
+        "name": "赵小闹"
+      },
+      "base_info": {
+        "cover": "https://p9-sign.douyinpic.com/obj/webcast-cover/7632273262667959055?x-expires=1796587200&x-signature=gQ8hXsi9V%2Bd1POInsEX%2FNjISpVc%3D&from=2622231899",
+        "id": "7716167592881179434",
+        "link": "snssdk1128://live?room_id=7716167592881179434",
+        "title": "2026火山演唱会开始啦"
+      },
+      "statistic_info": {
+        "hot_value": 4738
+      }
+    },
+    {
+      "author_info": {
+        "name": "七分（周日20:28）"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/webcast-cover/7696136508448951067?x-expires=1796587200&x-signature=3vECqU7ihUo4rqGybg4Ixr3baC4%3D&from=2622231899",
+        "id": "7716139238961548082",
+        "link": "snssdk1128://live?room_id=7716139238961548082",
+        "title": "宝爷爷聊人生感悟"
+      },
+      "statistic_info": {
+        "hot_value": 4725
+      }
+    },
+    {
+      "author_info": {
+        "name": "思念姐LB:晚上7，30开播"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/webcast-cover/7567707597320391487?x-expires=1796587200&x-signature=4tOsBPdLHL948U5XC0eJiPK73b0%3D&from=2622231899",
+        "id": "7716148566720416512",
+        "link": "snssdk1128://live?room_id=7716148566720416512",
+        "title": "思念姐LB:晚上7，30开播正"
+      },
+      "statistic_info": {
+        "hot_value": 4363
+      }
+    },
+    {
+      "author_info": {
+        "name": "萝卜璐🥕"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/webcast-cover/7713205982347905830?x-expires=1796587200&x-signature=uHVKk73z1UiX9wtDwLB1oCtje5E%3D&from=2622231899",
+        "id": "7716175027133532937",
+        "link": "snssdk1128://live?room_id=7716175027133532937",
+        "title": "聊聊天"
+      },
+      "statistic_info": {
+        "hot_value": 4360
+      }
+    },
+    {
+      "author_info": {
+        "name": "莹莹怪"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/webcast-cover/7480107613208972058?x-expires=1796587200&x-signature=uotvqZfW6RUHPH6Oqn4Th%2BYnWh8%3D&from=2622231899",
+        "id": "7716189258339437312",
+        "link": "snssdk1128://live?room_id=7716189258339437312",
+        "title": "赚点窝囊费"
+      },
+      "statistic_info": {
+        "hot_value": 4360
+      }
+    },
+    {
+      "author_info": {
+        "name": "麦子@（20：19）"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813c001_o4FoGAQUeAaRBJ0AEyRtD7tEEk1fQfxABqKAID?x-expires=1796587200&x-signature=nah9UVlz%2BJRVlPbYEUGaT4dB384%3D&from=2622231899",
+        "id": "7716164580363586354",
+        "link": "snssdk1128://live?room_id=7716164580363586354",
+        "title": "麦子@正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 4225
+      }
+    },
+    {
+      "author_info": {
+        "name": "星空钢琴手🎹"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/webcast-cover/7533216782472514323?x-expires=1796587200&x-signature=cghLFk2bm8PcIiUBMoSInii%2FJSQ%3D&from=2622231899",
+        "id": "7716175606060206889",
+        "link": "snssdk1128://live?room_id=7716175606060206889",
+        "title": "治愈系钢琴直播间"
+      },
+      "statistic_info": {
+        "hot_value": 4176
+      }
+    },
+    {
+      "author_info": {
+        "name": "沐冉🎧FM"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/webcast-cover/7589280217420598079?x-expires=1796587200&x-signature=APrhqD6KyizLPmQATp4grGYsPtk%3D&from=2622231899",
+        "id": "7716175054543391542",
+        "link": "snssdk1128://live?room_id=7716175054543391542",
+        "title": "前奏一响，全是青春"
+      },
+      "statistic_info": {
+        "hot_value": 3811
+      }
+    },
+    {
+      "author_info": {
+        "name": "李辉(勇敢)"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/webcast-cover/7712453460096158518?x-expires=1796587200&x-signature=J%2BGAzACYfS303Ryy6QGxVL8Ry5E%3D&from=2622231899",
+        "id": "7716168007222938368",
+        "link": "snssdk1128://live?room_id=7716168007222938368",
+        "title": "你有什么难言之隐情？"
+      },
+      "statistic_info": {
+        "hot_value": 3748
+      }
+    },
+    {
+      "author_info": {
+        "name": "暖心教学🎼静"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/webcast-cover/7168373237439761190?x-expires=1796587200&x-signature=k4VP%2FPl7gRxcDkPl9O7wM0kkImI%3D&from=2622231899",
+        "id": "7716177624905091850",
+        "link": "snssdk1128://live?room_id=7716177624905091850",
+        "title": "暖心唱🎼静正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 3730
+      }
+    },
+    {
+      "author_info": {
+        "name": "惊喜开屏广-涵涵2"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/webcast-cover/7613406701366659892?x-expires=1796587200&x-signature=UPupX7aIeTdO49dASKuzPBS%2F34M%3D&from=2622231899",
+        "id": "7715906959484226304",
+        "link": "snssdk1128://live?room_id=7715906959484226304",
+        "title": "欢迎大家来到直播间，一起分享交流爬楼问题！"
+      },
+      "statistic_info": {
+        "hot_value": 3700
+      }
+    },
+    {
+      "author_info": {
+        "name": "阿峰🏔电台"
+      },
+      "base_info": {
+        "cover": "https://p3-sign.douyinpic.com/obj/webcast-cover/7397076550010932018?x-expires=1796587200&x-signature=MOnDbmwsLbp9hEBt%2BRYnCmEsB38%3D&from=2622231899",
+        "id": "7716168059538443018",
+        "link": "snssdk1128://live?room_id=7716168059538443018",
+        "title": "经典怀旧歌曲永流传（音乐电台）"
+      },
+      "statistic_info": {
+        "hot_value": 3588
+      }
+    },
+    {
+      "author_info": {
+        "name": "木兰姐"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813_owQv6AA8pJBIPIjr6ADn7io2FAJ8wiEZAnQAp?x-expires=1796587200&x-signature=6um2dF8n75CrU95Jdp8iAocwuqk%3D&from=2622231899",
+        "id": "7716172476505574207",
+        "link": "snssdk1128://live?room_id=7716172476505574207",
+        "title": "我是木兰姐来至四川达州做一名娱"
+      },
+      "statistic_info": {
+        "hot_value": 3428
+      }
+    },
+    {
+      "author_info": {
+        "name": "铁梅好物（晚上9点40分）"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/webcast-cover/7544738980617554729?x-expires=1796587200&x-signature=0NgStgvrAnedmYqLs%2FvF1Mnands%3D&from=2622231899",
+        "id": "7716180925026470691",
+        "link": "snssdk1128://live?room_id=7716180925026470691",
+        "title": "新人渴望大哥守护"
+      },
+      "statistic_info": {
+        "hot_value": 3424
+      }
+    },
+    {
+      "author_info": {
+        "name": "小文儿"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/webcast-cover/7351028974635715369?x-expires=1796587200&x-signature=tk7SoBPUOcFd3ZcdPgR%2Bi5EeAts%3D&from=2622231899",
+        "id": "7716167872917162788",
+        "link": "snssdk1128://live?room_id=7716167872917162788",
+        "title": "门外可以点赞了"
+      },
+      "statistic_info": {
+        "hot_value": 3348
+      }
+    },
+    {
+      "author_info": {
+        "name": "🔥云中赫🔥《公司招艺人》"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/webcast-cover/7680833092097215278?x-expires=1796587200&x-signature=D00tH9HBMzdziUUc8lzPJHKv0MU%3D&from=2622231899",
+        "id": "7716174802238753576",
+        "link": "snssdk1128://live?room_id=7716174802238753576",
+        "title": "首次浠水富硒鸡蛋专场，欢迎品鉴"
+      },
+      "statistic_info": {
+        "hot_value": 3338
+      }
+    },
+    {
+      "author_info": {
+        "name": "夜猫土豆故事馆"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/webcast-cover/7652962662292409131?x-expires=1796587200&x-signature=YUfiW9fhJZj6ylMSZ2crEimat5g%3D&from=2622231899",
+        "id": "7716174857045560105",
+        "link": "snssdk1128://live?room_id=7716174857045560105",
+        "title": "客观里面请啦|奇闻异事|民间故事|睡前故事"
+      },
+      "statistic_info": {
+        "hot_value": 3320
+      }
+    },
+    {
+      "author_info": {
+        "name": "杨丽¹⁰⁸中央歌剧院女中音"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/webcast-cover/7363558532571990821?x-expires=1796587200&x-signature=H29VxQTPHi2%2B5skGPjB%2BORaMiUI%3D&from=2622231899",
+        "id": "7716167322389482266",
+        "link": "snssdk1128://live?room_id=7716167322389482266",
+        "title": "让音乐治愈疲惫，让歌声温暖心灵"
+      },
+      "statistic_info": {
+        "hot_value": 3268
+      }
+    },
+    {
+      "author_info": {
+        "name": "熹屿老师教唱歌"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/aweme-avatar/douyin-user-image-file_118bb2b1937b1df5292b79b972409bb3?x-expires=1796587200&x-signature=7oQBnNbKKN3FcwoPs6VBQyUQwbQ%3D&from=2622231899",
+        "id": "7716179754596387611",
+        "link": "snssdk1128://live?room_id=7716179754596387611",
+        "title": "熹屿老师教唱歌正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 3218
+      }
+    },
+    {
+      "author_info": {
+        "name": "萌萌～"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813c000-ce_o4QA6fPZuwu9D2AQAV0EALEeeELFIBwPq1kZAB?x-expires=1796587200&x-signature=S52YXCTOKX%2F0527c%2BVz4TNTR4BU%3D&from=2622231899",
+        "id": "7716188314847480618",
+        "link": "snssdk1128://live?room_id=7716188314847480618",
+        "title": "我是僵尸王！我要吃脑子！"
+      },
+      "statistic_info": {
+        "hot_value": 3208
+      }
+    },
+    {
+      "author_info": {
+        "name": "郑永波"
+      },
+      "base_info": {
+        "cover": "https://p3-sign.douyinpic.com/obj/webcast-cover/7714249250151680795?x-expires=1796587200&x-signature=M%2BbDD9Wc6a17Y37EY2L5lbPMkFc%3D&from=2622231899",
+        "id": "7716178160294988607",
+        "link": "snssdk1128://live?room_id=7716178160294988607",
+        "title": "保持理智 相信未来"
+      },
+      "statistic_info": {
+        "hot_value": 3169
+      }
+    },
+    {
+      "author_info": {
+        "name": "牛姐（每晚9点20开始)"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813_okEAzk3A4CfA6g93CqIADfhAM5zXR8Aq5NCFgC?x-expires=1796587200&x-signature=0VfgGu%2BuBg2ySuLiybSoRONWP6o%3D&from=2622231899",
+        "id": "7716180012747033379",
+        "link": "snssdk1128://live?room_id=7716180012747033379",
+        "title": "牛姐（每晚9点2…正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 3106
+      }
+    },
+    {
+      "author_info": {
+        "name": "𝑇.徐来🍟"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/webcast-cover/7501337607490800434?x-expires=1796587200&x-signature=sZ7L%2BXLwM4LSt33deICML67qZY4%3D&from=2622231899",
+        "id": "7716175172134472511",
+        "link": "snssdk1128://live?room_id=7716175172134472511",
+        "title": "我咋能猜透你嘞？"
+      },
+      "statistic_info": {
+        "hot_value": 3090
+      }
+    },
+    {
+      "author_info": {
+        "name": "十三哥帮你解（繁星）"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/aweme-avatar/mosaic-legacy_3796_2975850990?x-expires=1796587200&x-signature=UWsGCB7woGL3YyCG9bL4LpBeX%2Fs%3D&from=2622231899",
+        "id": "7716152031107009320",
+        "link": "snssdk1128://live?room_id=7716152031107009320",
+        "title": "十三哥帮你解（繁星）正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 3074
+      }
+    },
+    {
+      "author_info": {
+        "name": "刘梦杰"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/webcast-cover/7663824321365707529?x-expires=1796587200&x-signature=OG%2F6cKjIoei7ls2FoKyXNTs5%2BXM%3D&from=2622231899",
+        "id": "7716165562748963625",
+        "link": "snssdk1128://live?room_id=7716165562748963625",
+        "title": "热干面主理人"
+      },
+      "statistic_info": {
+        "hot_value": 3008
+      }
+    },
+    {
+      "author_info": {
+        "name": "云游哥（晚上九点半开播）"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/webcast-cover/7697239187233819407?x-expires=1796587200&x-signature=zYsvihIuw00DP792MC%2Flz4qPrww%3D&from=2622231899",
+        "id": "7716182795064544026",
+        "link": "snssdk1128://live?room_id=7716182795064544026",
+        "title": "云游哥脱口秀好多人看直播"
+      },
+      "statistic_info": {
+        "hot_value": 3006
+      }
+    },
+    {
+      "author_info": {
+        "name": "娜美🐾"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/aweme-avatar/douyin-user-image-file_970e4a8c73f04334631b35d6686d0719?x-expires=1796587200&x-signature=Qe6n3qmO%2Fb6f9KH3%2BGGIEpp8ae8%3D&from=2622231899",
+        "id": "7716186378135948075",
+        "link": "snssdk1128://live?room_id=7716186378135948075",
+        "title": "展馆黑漆漆，娜美好怕怕"
+      },
+      "statistic_info": {
+        "hot_value": 2998
+      }
+    },
+    {
+      "author_info": {
+        "name": "素言🔱"
+      },
+      "base_info": {
+        "cover": "https://p9-sign.douyinpic.com/obj/webcast-cover/7631212156893498127?x-expires=1796587200&x-signature=1RVGiqapYJvNGGXXcS3M48EiRu0%3D&from=2622231899",
+        "id": "7716149433985731338",
+        "link": "snssdk1128://live?room_id=7716149433985731338",
+        "title": "我若盛开，蝴蝶自来"
+      },
+      "statistic_info": {
+        "hot_value": 2984
+      }
+    },
+    {
+      "author_info": {
+        "name": "看淡姐--晚上9.10分开播"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/aweme-avatar/mosaic-legacy_3791_5035712059?x-expires=1796587200&x-signature=x1qtVaTK46SWQcZfRT7bEaayip0%3D&from=2622231899",
+        "id": "7716177446042618675",
+        "link": "snssdk1128://live?room_id=7716177446042618675",
+        "title": "看淡正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 2983
+      }
+    },
+    {
+      "author_info": {
+        "name": "𝑇.蛋挞⁰⁸²⁷ 《紫蝴蝶》8号上线！"
+      },
+      "base_info": {
+        "cover": "https://p9-sign.douyinpic.com/obj/webcast-cover/7704997454659226419?x-expires=1796587200&x-signature=A5uf3J1GrfRNqrMgzA77BiBEwCE%3D&from=2622231899",
+        "id": "7716169046203386675",
+        "link": "snssdk1128://live?room_id=7716169046203386675",
+        "title": "哦？说唱的低音炮"
+      },
+      "statistic_info": {
+        "hot_value": 2970
+      }
+    },
+    {
+      "author_info": {
+        "name": "内双诡事录"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/aweme-avatar/tos-cn-avt-0015_9ce990f72cbca1ee388028e2cb1105e0?x-expires=1796587200&x-signature=zb3lDdwqE%2BFQI1i5J7dBmICxoGI%3D&from=2622231899",
+        "id": "7716176938993453850",
+        "link": "snssdk1128://live?room_id=7716176938993453850",
+        "title": "哄睡！我看谁不进来"
+      },
+      "statistic_info": {
+        "hot_value": 2871
+      }
+    },
+    {
+      "author_info": {
+        "name": "关羽秀—-诗诗"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/webcast-cover/7471525789943745332?x-expires=1796587200&x-signature=6M6EWDj2BH9lpqpNjWjUsiMt2t0%3D&from=2622231899",
+        "id": "7716176346304924456",
+        "link": "snssdk1128://live?room_id=7716176346304924456",
+        "title": "我是我的王正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 2864
+      }
+    },
+    {
+      "author_info": {
+        "name": "不乖的猴🐒昕安"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/aweme-avatar/mosaic-legacy_3795_3047680722?x-expires=1796587200&x-signature=RAdRw9FHp6NyH8bWcZ8W1AaIs8o%3D&from=2622231899",
+        "id": "7716179425452247834",
+        "link": "snssdk1128://live?room_id=7716179425452247834",
+        "title": "不爱说话的主播"
+      },
+      "statistic_info": {
+        "hot_value": 2808
+      }
+    },
+    {
+      "author_info": {
+        "name": "梅姐来了🎤（晚21:18首播）"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813c000-ce_o0AAtIArl11A7xdtM7i7CiMAeE9B9wvncEfB3N?x-expires=1796587200&x-signature=2EiL296ZgSajdi8c1djp%2FK5EPKg%3D&from=2622231899",
+        "id": "7716180412418050852",
+        "link": "snssdk1128://live?room_id=7716180412418050852",
+        "title": "进去看看普通人怎么开播挣米的"
+      },
+      "statistic_info": {
+        "hot_value": 2743
+      }
+    },
+    {
+      "author_info": {
+        "name": "雨彤好物（晚上7点30分开播）"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/webcast-cover/7439323615616862991?x-expires=1796587200&x-signature=qtzKKSqOflIX%2Bhkk%2BK21Rg%2BJyoE%3D&from=2622231899",
+        "id": "7716151896826432291",
+        "link": "snssdk1128://live?room_id=7716151896826432291",
+        "title": "雨彤好物（晚上7…正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 2707
+      }
+    },
+    {
+      "author_info": {
+        "name": "阿耶✌️"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/webcast-cover/7323544329585363763?x-expires=1796587200&x-signature=jK77NG9bgFByDTmj7G3q0jjXH%2Fo%3D&from=2622231899",
+        "id": "7716180994008582938",
+        "link": "snssdk1128://live?room_id=7716180994008582938",
+        "title": "进来听歌呀"
+      },
+      "statistic_info": {
+        "hot_value": 2700
+      }
+    },
+    {
+      "author_info": {
+        "name": "明明就是许明明"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/webcast-cover/7682406770962680586?x-expires=1796587200&x-signature=ZGwTet%2BViiJWd3pFQ1NNje1rKEg%3D&from=2622231899",
+        "id": "7716167279225916200",
+        "link": "snssdk1128://live?room_id=7716167279225916200",
+        "title": "又是一个秋带走了夏天的风"
+      },
+      "statistic_info": {
+        "hot_value": 2698
+      }
+    },
+    {
+      "author_info": {
+        "name": "多多宝藏女装（爱迟到版"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/webcast-cover/7521695661830621994?x-expires=1796587200&x-signature=Qd20IBrP0gfLX9TvwnlgKD1JV0w%3D&from=2622231899",
+        "id": "7716185933619809058",
+        "link": "snssdk1128://live?room_id=7716185933619809058",
+        "title": "原创背景回来了…"
+      },
+      "statistic_info": {
+        "hot_value": 2679
+      }
+    },
+    {
+      "author_info": {
+        "name": "开心果(晚8点38分开播)"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813c001_o8yeI0hCTAFkvnNzAVOdhkgEztAufAARbCAy8I?x-expires=1796587200&x-signature=IktzQXHRTlLakbY7xU50io6%2F%2Bxs%3D&from=2622231899",
+        "id": "7716169021816572726",
+        "link": "snssdk1128://live?room_id=7716169021816572726",
+        "title": "开心果正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 2639
+      }
+    },
+    {
+      "author_info": {
+        "name": "陕北狼牙—公益护农"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/webcast-cover/7714521539441609523?x-expires=1796587200&x-signature=ZeVoeEykH%2FADci0YSQ8xHpXmD30%3D&from=2622231899",
+        "id": "7716159402385902390",
+        "link": "snssdk1128://live?room_id=7716159402385902390",
+        "title": "出征"
+      },
+      "statistic_info": {
+        "hot_value": 2609
+      }
+    },
+    {
+      "author_info": {
+        "name": "涛哥1  晚上8.50"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/webcast-cover/7579245278788782857?x-expires=1796587200&x-signature=KxPf6i8GQIYyXkmMOlbLY4iIKeE%3D&from=2622231899",
+        "id": "7716168262976719626",
+        "link": "snssdk1128://live?room_id=7716168262976719626",
+        "title": "直播间不进人怎么办正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 2604
+      }
+    },
+    {
+      "author_info": {
+        "name": "天意、"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/webcast-cover/7629015560201865994?x-expires=1796587200&x-signature=kgsLAUYj9klDi4NuW4bkNAFHMTY%3D&from=2622231899",
+        "id": "7716171491183708938",
+        "link": "snssdk1128://live?room_id=7716171491183708938",
+        "title": "传递正能量"
+      },
+      "statistic_info": {
+        "hot_value": 2600
+      }
+    },
+    {
+      "author_info": {
+        "name": "红月亮星期天晚上9：20开播"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813c000-ce_oIHhqEI21ADzwTAPE8BAC6ZiinFU9YTEhA0efA?x-expires=1796587200&x-signature=ajeVJfTItNpuOu%2Bksf4HI30dvac%3D&from=2622231899",
+        "id": "7716180156158577435",
+        "link": "snssdk1128://live?room_id=7716180156158577435",
+        "title": "苦菜花晚上9点28分开播正在直"
+      },
+      "statistic_info": {
+        "hot_value": 2598
+      }
+    },
+    {
+      "author_info": {
+        "name": "跑跑卡丁车手游雨神"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/webcast-cover/0447476a02ec5295d8d5fa84d637b7ef.jpg?x-expires=1796587200&x-signature=oAbi2B7%2B0doZFdRhIsWFKQiX5UU%3D&from=2622231899",
+        "id": "7716155654973557523",
+        "link": "snssdk1128://live?room_id=7716155654973557523",
+        "title": "苹果，安卓，双系统，竞速一切"
+      },
+      "statistic_info": {
+        "hot_value": 2556
+      }
+    },
+    {
+      "author_info": {
+        "name": "𝒀.言酌ღ"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/webcast-cover/7516952618061695796?x-expires=1796587200&x-signature=RbLwzXQYffA%2FQ3S%2B9ZtevPbdj7A%3D&from=2622231899",
+        "id": "7716177605182933769",
+        "link": "snssdk1128://live?room_id=7716177605182933769",
+        "title": "（温青pia戏，你真的不来吗？）理性剖析文本、微醺品味角色人生"
+      },
+      "statistic_info": {
+        "hot_value": 2556
+      }
+    },
+    {
+      "author_info": {
+        "name": "常玉."
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/webcast-cover/7684614926308035378?x-expires=1796587200&x-signature=FqkCBdl5bmZ0q85sNrMhW4dGD%2FE%3D&from=2622231899",
+        "id": "7716168999133940507",
+        "link": "snssdk1128://live?room_id=7716168999133940507",
+        "title": "别问了，我冷"
+      },
+      "statistic_info": {
+        "hot_value": 2556
+      }
+    },
+    {
+      "author_info": {
+        "name": "果果🍎🍎（惊叫唤）安琪拉"
+      },
+      "base_info": {
+        "cover": "https://p3-sign.douyinpic.com/obj/webcast-cover/7411076780821629705?x-expires=1796587200&x-signature=yVt%2BY26F7dWbkeSt1cKBrI2OqJw%3D&from=2622231899",
+        "id": "7716170677490830114",
+        "link": "snssdk1128://live?room_id=7716170677490830114",
+        "title": "果果🍎🍎（惊叫唤）安琪拉正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 2556
+      }
+    },
+    {
+      "author_info": {
+        "name": "森与知己"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/webcast-cover/7674182221967690539?x-expires=1796587200&x-signature=hmG96dM%2FEswO9nN%2BS6sIs%2BQF3hc%3D&from=2622231899",
+        "id": "7716159374234176310",
+        "link": "snssdk1128://live?room_id=7716159374234176310",
+        "title": "欢迎木家人回家"
+      },
+      "statistic_info": {
+        "hot_value": 2519
+      }
+    },
+    {
+      "author_info": {
+        "name": "青野（国服小乔）"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/webcast-cover/7524232068100901686?x-expires=1796587200&x-signature=SyW6cL8qs%2FwKQAe6fftJkYT9ZHk%3D&from=2622231899",
+        "id": "7716175070846257946",
+        "link": "snssdk1128://live?room_id=7716175070846257946",
+        "title": "大厅5排 玩小乔把把MVP 灯牌礼活动进行中"
+      },
+      "statistic_info": {
+        "hot_value": 2499
+      }
+    },
+    {
+      "author_info": {
+        "name": "三生实修"
+      },
+      "base_info": {
+        "cover": "https://p9-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813_cafaa4e006e74124a6659eaecd27e7eb?x-expires=1796587200&x-signature=OpBAH1I4zKzr2sGYhYundKSRqOw%3D&from=2622231899",
+        "id": "7716175120147548966",
+        "link": "snssdk1128://live?room_id=7716175120147548966",
+        "title": "打坐实修，这里是免费交流的平台"
+      },
+      "statistic_info": {
+        "hot_value": 2475
+      }
+    },
+    {
+      "author_info": {
+        "name": "陈奶奶.每天晚上9：30开播"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/webcast-cover/7537693586400070400?x-expires=1796587200&x-signature=4w%2Fmh4v%2FBG%2FgnYsLCWEv5No%2Bxpo%3D&from=2622231899",
+        "id": "7716181474394786594",
+        "link": "snssdk1128://live?room_id=7716181474394786594",
+        "title": "陈奶奶.每天晚上…正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 2471
+      }
+    },
+    {
+      "author_info": {
+        "name": "小虎哥21：30"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813_46a813b9bcd04ec193a7836556afa7e0?x-expires=1796587200&x-signature=qeFTWJcqLlfOHkHxCf3EinklYwE%3D&from=2622231899",
+        "id": "7716183277874645796",
+        "link": "snssdk1128://live?room_id=7716183277874645796",
+        "title": "东北虎((晚上2…正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 2470
+      }
+    },
+    {
+      "author_info": {
+        "name": "钱说"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/aweme-avatar/tos-cn-avt-0015_853b9ac03ebbbbca081f08e67148033c?x-expires=1796587200&x-signature=LkfetYuxuaJ8zDf6%2BnhIHc6haoA%3D&from=2622231899",
+        "id": "7716187667037227785",
+        "link": "snssdk1128://live?room_id=7716187667037227785",
+        "title": "物质文明与精神文明双丰收，绵长胜辉煌..."
+      },
+      "statistic_info": {
+        "hot_value": 2403
+      }
+    },
+    {
+      "author_info": {
+        "name": "鑫莘切片三号直播间"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/webcast-cover/7716166145237601059?x-expires=1796587200&x-signature=i99a3s4ZP9YQ0JGaWVZEdfKumHo%3D&from=2622231899",
+        "id": "7716167939292236553",
+        "link": "snssdk1128://live?room_id=7716167939292236553",
+        "title": "微付米撬动自然流流"
+      },
+      "statistic_info": {
+        "hot_value": 2402
+      }
+    },
+    {
+      "author_info": {
+        "name": "珊珊（大侄女）"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/aweme-avatar/tos-cn-avt-0015_af15faeaa5074dc2e4229629bb77dbbb?x-expires=1796587200&x-signature=VGNSdqo6AiWgLeVSpdKmPmg9WIE%3D&from=2622231899",
+        "id": "7716161109681589043",
+        "link": "snssdk1128://live?room_id=7716161109681589043",
+        "title": "演唱会只看山歌万里"
+      },
+      "statistic_info": {
+        "hot_value": 2374
+      }
+    },
+    {
+      "author_info": {
+        "name": "天涯哥 20：30"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/webcast-cover/7677202126405454627?x-expires=1796587200&x-signature=LQuGiMN6FCz6FTvUJdi8C3rPLpI%3D&from=2622231899",
+        "id": "7716167244627741494",
+        "link": "snssdk1128://live?room_id=7716167244627741494",
+        "title": "励志人生～涅槃重生"
+      },
+      "statistic_info": {
+        "hot_value": 2354
+      }
+    },
+    {
+      "author_info": {
+        "name": "忆兰🎤，晚上九点播"
+      },
+      "base_info": {
+        "cover": "https://p9-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813c001_osABTrRlA67eEWWBFeADYEIDPAWanAAE6ZfHtq?x-expires=1796587200&x-signature=diE0o6vSEArKyrnql2mQIjPCthQ%3D&from=2622231899",
+        "id": "7716177622518385443",
+        "link": "snssdk1128://live?room_id=7716177622518385443",
+        "title": "依男（小）正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 2325
+      }
+    },
+    {
+      "author_info": {
+        "name": "𝑇.苏曜☀️⁰¹²²"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/webcast-cover/7685619063082535714?x-expires=1796587200&x-signature=yXqhQo62eKKY43y%2BKdxyo5u4XtU%3D&from=2622231899",
+        "id": "7716183500375329571",
+        "link": "snssdk1128://live?room_id=7716183500375329571",
+        "title": "虚拟歌手"
+      },
+      "statistic_info": {
+        "hot_value": 2307
+      }
+    },
+    {
+      "author_info": {
+        "name": "𝑇.姜添ᴶᵀ"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/webcast-cover/7702784333610257192?x-expires=1796587200&x-signature=cXLFTW0wRe7WB%2FNCljo%2B1w7O2%2Fc%3D&from=2622231899",
+        "id": "7716147247679048463",
+        "link": "snssdk1128://live?room_id=7716147247679048463",
+        "title": "初雪"
+      },
+      "statistic_info": {
+        "hot_value": 2306
+      }
+    },
+    {
+      "author_info": {
+        "name": "逍遥🎵音乐电台"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/webcast-cover/7476117901993560843?x-expires=1796587200&x-signature=QqXhDM5b1w8faP8E6V71eFpeExQ%3D&from=2622231899",
+        "id": "7716164815019412239",
+        "link": "snssdk1128://live?room_id=7716164815019412239",
+        "title": "专业电台主持人陪你听经典老歌"
+      },
+      "statistic_info": {
+        "hot_value": 2302
+      }
+    },
+    {
+      "author_info": {
+        "name": "惊喜 广听歌（墨墨）"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/webcast-cover/7509539794976918310?x-expires=1796587200&x-signature=TKHn6ECcIsHVjJAn7cfcJoh5p4Y%3D&from=2622231899",
+        "id": "7715912324191701800",
+        "link": "snssdk1128://live?room_id=7715912324191701800",
+        "title": "游戏进行中.大家一起交流 爬*楼"
+      },
+      "statistic_info": {
+        "hot_value": 2279
+      }
+    },
+    {
+      "author_info": {
+        "name": "蔡澜澜"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/webcast-cover/7449709057575111464?x-expires=1796587200&x-signature=YwpFlvHb%2B0ChCq%2F0r56HrnnXqZQ%3D&from=2622231899",
+        "id": "7716107536893627136",
+        "link": "snssdk1128://live?room_id=7716107536893627136",
+        "title": "放松｜思考｜陪伴"
+      },
+      "statistic_info": {
+        "hot_value": 2274
+      }
+    },
+    {
+      "author_info": {
+        "name": "九姐《每晚9点10分》开播"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/webcast-cover/7700609759943871270?x-expires=1796587200&x-signature=q4QZ1gpWBfEX9rZI8Y2ikdp4TWg%3D&from=2622231899",
+        "id": "7716177733172103986",
+        "link": "snssdk1128://live?room_id=7716177733172103986",
+        "title": "九姐@《晚上9点…正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 2267
+      }
+    },
+    {
+      "author_info": {
+        "name": "小西贝19:30"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/webcast-cover/7461574569791671049?x-expires=1796587200&x-signature=Grl5GZy7%2Fgk7FYSU9c%2FvqMNKvXk%3D&from=2622231899",
+        "id": "7716150234136464137",
+        "link": "snssdk1128://live?room_id=7716150234136464137",
+        "title": "小西贝19:30正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 2246
+      }
+    },
+    {
+      "author_info": {
+        "name": "松哥（百姓摔跤大舞台）"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/aweme-avatar/tos-cn-avt-0015_2c6dd4406e790bdb33e8a5a80fbc92e9?x-expires=1796587200&x-signature=nPTm9DJl4zwSSc%2Bc9cJnDkQ9JfM%3D&from=2622231899",
+        "id": "7716186046819486499",
+        "link": "snssdk1128://live?room_id=7716186046819486499",
+        "title": "摔跤大舞台"
+      },
+      "statistic_info": {
+        "hot_value": 2245
+      }
+    },
+    {
+      "author_info": {
+        "name": "英子丫💁🏿"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/webcast-cover/7300935989022067493?x-expires=1796587200&x-signature=IDB3XtoRTTYA9V60t8dykZPVe78%3D&from=2622231899",
+        "id": "7716181711797029641",
+        "link": "snssdk1128://live?room_id=7716181711797029641",
+        "title": "唱歌聊天，喜欢就关注～"
+      },
+      "statistic_info": {
+        "hot_value": 2211
+      }
+    },
+    {
+      "author_info": {
+        "name": "清风拂山岗！《晚上8点半开播》"
+      },
+      "base_info": {
+        "cover": "https://p3-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813c001_ebd02b63516d4b17936ce150462da1cd?x-expires=1796587200&x-signature=tpN8LBhLMOrGsk1zMQumzqiVOiM%3D&from=2622231899",
+        "id": "7716171466005547826",
+        "link": "snssdk1128://live?room_id=7716171466005547826",
+        "title": "清风拂山岗！《晚…正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 2182
+      }
+    },
+    {
+      "author_info": {
+        "name": "花花姐，晚上8:50开润源茶麸播"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813c001_44bb6def4265416a9b68c9438108bbbe?x-expires=1796587200&x-signature=5nqKY4g3utKiBOoY%2BcXZzUpGBCg%3D&from=2622231899",
+        "id": "7716173119855692553",
+        "link": "snssdk1128://live?room_id=7716173119855692553",
+        "title": "花花姐，晚上8:…正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 2162
+      }
+    },
+    {
+      "author_info": {
+        "name": "肖金元（安）好物晚21点左右开播"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813c001_97d795ae0e7740c892961a278a2c06fd?x-expires=1796587200&x-signature=SmSYw24wBlE6BH%2FIN7eGvkEvAoE%3D&from=2622231899",
+        "id": "7716172935769230090",
+        "link": "snssdk1128://live?room_id=7716172935769230090",
+        "title": "肖金元（每晚21…正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 2155
+      }
+    },
+    {
+      "author_info": {
+        "name": "美丽姐1 晚上9点38分"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813c001_oAFPZtAQAEmIgRizpwPidCAi5RIACA4xBAIku?x-expires=1796587200&x-signature=uWGJ4XxIUQD9CnnhNUXwEa8zryQ%3D&from=2622231899",
+        "id": "7716185650018700070",
+        "link": "snssdk1128://live?room_id=7716185650018700070",
+        "title": "美丽姐1经验分享聊天主播"
+      },
+      "statistic_info": {
+        "hot_value": 2077
+      }
+    },
+    {
+      "author_info": {
+        "name": "彭哥（21：18）"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/webcast-cover/7697786356638075675?x-expires=1796587200&x-signature=JbAim1L5iTb4jk9l28zGnw3RXwQ%3D&from=2622231899",
+        "id": "7716179623872826122",
+        "link": "snssdk1128://live?room_id=7716179623872826122",
+        "title": "好久不见"
+      },
+      "statistic_info": {
+        "hot_value": 2056
+      }
+    },
+    {
+      "author_info": {
+        "name": "粤剧DD娟"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/webcast-cover/7325766747301120802?x-expires=1796587200&x-signature=A4tdNBl0x2KUBbjcgL22fdSLOpc%3D&from=2622231899",
+        "id": "7716170803817089801",
+        "link": "snssdk1128://live?room_id=7716170803817089801",
+        "title": "欢迎您来到DD娟直播间。"
+      },
+      "statistic_info": {
+        "hot_value": 2037
+      }
+    },
+    {
+      "author_info": {
+        "name": "小洪的乡村生活"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/webcast-cover/7704647500296178451?x-expires=1796587200&x-signature=OQ7NNpF7uBqueQbBvFWzdsq0GRI%3D&from=2622231899",
+        "id": "7716180553490975524",
+        "link": "snssdk1128://live?room_id=7716180553490975524",
+        "title": "你是那个双手插兜的男人吗？"
+      },
+      "statistic_info": {
+        "hot_value": 2021
+      }
+    },
+    {
+      "author_info": {
+        "name": "尚品-剧制（猎诡摆渡人）"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813_d1e4f98387f54d4091dc180d2c90f186?x-expires=1796587200&x-signature=x02rPRnjMS%2FDtUlBoy3oXtLd5Ag%3D&from=2622231899",
+        "id": "7716189617745398569",
+        "link": "snssdk1128://live?room_id=7716189617745398569",
+        "title": "直播间少进点人"
+      },
+      "statistic_info": {
+        "hot_value": 2008
+      }
+    },
+    {
+      "author_info": {
+        "name": "梵林电台"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/aweme-avatar/tos-cn-avt-0015_40e8450f125262e31106f7126ee19f3c?x-expires=1796587200&x-signature=o7LSGPi9%2F0ddi76wcRXk90K2QDg%3D&from=2622231899",
+        "id": "7716175100197784320",
+        "link": "snssdk1128://live?room_id=7716175100197784320",
+        "title": "藏在歌里的遗憾"
+      },
+      "statistic_info": {
+        "hot_value": 1952
+      }
+    },
+    {
+      "author_info": {
+        "name": "杉妹20:10"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813c001_oITZfwAqEidmYZAAoH0AdB2C7IxoNYAvgAciDe?x-expires=1796587200&x-signature=0aXvfPJz9TkQaqu0Mw1xNQcxte4%3D&from=2622231899",
+        "id": "7716164093061237504",
+        "link": "snssdk1128://live?room_id=7716164093061237504",
+        "title": "80后农村人开启首播第一天"
+      },
+      "statistic_info": {
+        "hot_value": 1949
+      }
+    },
+    {
+      "author_info": {
+        "name": "惟一"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/webcast-cover/7556231636552829739?x-expires=1796587200&x-signature=nZVZodAqzctNzC3EUZ8AkTFVuzo%3D&from=2622231899",
+        "id": "7716177185484114723",
+        "link": "snssdk1128://live?room_id=7716177185484114723",
+        "title": "惟一正在直播直播创业如何突破个"
+      },
+      "statistic_info": {
+        "hot_value": 1946
+      }
+    },
+    {
+      "author_info": {
+        "name": "金羊很努力"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/webcast-cover/7627435778435894066?x-expires=1796587200&x-signature=S9tVtxGHb%2FZkgS6lXs4aFoi4ufk%3D&from=2622231899",
+        "id": "7716164427917478682",
+        "link": "snssdk1128://live?room_id=7716164427917478682",
+        "title": "正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 1934
+      }
+    },
+    {
+      "author_info": {
+        "name": "峰哥  （21点18分首播）"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/webcast-cover/7664595338090597129?x-expires=1796587200&x-signature=ZdWTPLjcdnVKefjWLi9AP38%2B7II%3D&from=2622231899",
+        "id": "7716179203601173274",
+        "link": "snssdk1128://live?room_id=7716179203601173274",
+        "title": "峰哥（筹播）正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 1923
+      }
+    },
+    {
+      "author_info": {
+        "name": "紫萱优选（晚上19：30直播）"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/webcast-cover/7386773176853744418?x-expires=1796587200&x-signature=HyIgoFcPTo%2B0Wk%2FXj1EsFWwqEsQ%3D&from=2622231899",
+        "id": "7716151154881006387",
+        "link": "snssdk1128://live?room_id=7716151154881006387",
+        "title": "热菜涨小可爱的进"
+      },
+      "statistic_info": {
+        "hot_value": 1921
+      }
+    },
+    {
+      "author_info": {
+        "name": "小竣(晚上21:40)"
+      },
+      "base_info": {
+        "cover": "https://p3-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813_ocAHZVytezhlADAzCLzSQvfTA69CgAPEZtdAIA?x-expires=1796587200&x-signature=RisygH1Z7%2BxJwjxw1is0SNYUz28%3D&from=2622231899",
+        "id": "7716186020483468042",
+        "link": "snssdk1128://live?room_id=7716186020483468042",
+        "title": "打工族也来开播了"
+      },
+      "statistic_info": {
+        "hot_value": 1915
+      }
+    },
+    {
+      "author_info": {
+        "name": "许开心17:10分"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/aweme-avatar/tos-cn-avt-0015_f8c5b412ba34f123c3515e0612b462b0?x-expires=1796587200&x-signature=mBEaJcXxWQqvkKWSRUhqS9PsSVk%3D&from=2622231899",
+        "id": "7716115756576246562",
+        "link": "snssdk1128://live?room_id=7716115756576246562",
+        "title": "许开心17:10分正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 1914
+      }
+    },
+    {
+      "author_info": {
+        "name": "川娃定时=晚九点十分开播星期一、三五开播"
+      },
+      "base_info": {
+        "cover": "https://p9-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813_7450d2057e154d3f8004eb06acfe1b6d?x-expires=1796587200&x-signature=Efe8E7BpRgFh4fpLPMeQBYlY2XE%3D&from=2622231899",
+        "id": "7716186411360799528",
+        "link": "snssdk1128://live?room_id=7716186411360799528",
+        "title": "川娃安姐定时首播…正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 1912
+      }
+    },
+    {
+      "author_info": {
+        "name": "张幺妹:(20:30)"
+      },
+      "base_info": {
+        "cover": "https://p3-sign.douyinpic.com/obj/webcast-cover/7646760321222527794?x-expires=1796587200&x-signature=7E3n9ebci%2FWuCgXaVwatYF82yZo%3D&from=2622231899",
+        "id": "7716166728484555556",
+        "link": "snssdk1128://live?room_id=7716166728484555556",
+        "title": "欢迎大家走进直播间～"
+      },
+      "statistic_info": {
+        "hot_value": 1908
+      }
+    },
+    {
+      "author_info": {
+        "name": "如果云知道"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813_7a3f9bc9ff7d4610a73c63a7e60cb501?x-expires=1796587200&x-signature=OJITPpx48y22Xg0g7DUdycsnk%2Bw%3D&from=2622231899",
+        "id": "7716148306367367945",
+        "link": "snssdk1128://live?room_id=7716148306367367945",
+        "title": "如果云知道正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 1883
+      }
+    },
+    {
+      "author_info": {
+        "name": "虎哥"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/webcast-cover/7458237827189394226?x-expires=1796587200&x-signature=rJMHHTxCr8neejUKFflSu4ihUa8%3D&from=2622231899",
+        "id": "7716146926127434530",
+        "link": "snssdk1128://live?room_id=7716146926127434530",
+        "title": "新人如何正确做直播"
+      },
+      "statistic_info": {
+        "hot_value": 1873
+      }
+    },
+    {
+      "author_info": {
+        "name": "景姐"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813_3b5c9264728b418b902bf032efe5b6d5?x-expires=1796587200&x-signature=A2%2BxbJ57mXT7ZVcrDdjcGTreFpk%3D&from=2622231899",
+        "id": "7716148836955114282",
+        "link": "snssdk1128://live?room_id=7716148836955114282",
+        "title": "景姐（晚上9..…正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 1864
+      }
+    },
+    {
+      "author_info": {
+        "name": "🍭唐文娟ººº"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/webcast-cover/7332112983499262756?x-expires=1796587200&x-signature=fxjMp0%2Bi6L%2BKaUUPAN2jFlxo9C4%3D&from=2622231899",
+        "id": "7716165011124325120",
+        "link": "snssdk1128://live?room_id=7716165011124325120",
+        "title": "决赛助力啦"
+      },
+      "statistic_info": {
+        "hot_value": 1863
+      }
+    },
+    {
+      "author_info": {
+        "name": "林树（三角洲行动）"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/webcast-cover/7653764697792285481?x-expires=1796587200&x-signature=d16jWc%2Bm1rs4iMN1N3%2BONZmMVfA%3D&from=2622231899",
+        "id": "7716182439979830025",
+        "link": "snssdk1128://live?room_id=7716182439979830025",
+        "title": "拯救破产大兵！"
+      },
+      "statistic_info": {
+        "hot_value": 1858
+      }
+    },
+    {
+      "author_info": {
+        "name": "千衣⁵²⁷¹"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813c000-ce_oQVqRZsmAAA8A9fGwIFYGloDCfrCPgUEEACAyQ?x-expires=1796587200&x-signature=aZ7Wl7Rq8a35gAcXClxeikiSazg%3D&from=2622231899",
+        "id": "7716173425378888483",
+        "link": "snssdk1128://live?room_id=7716173425378888483",
+        "title": "早安"
+      },
+      "statistic_info": {
+        "hot_value": 1856
+      }
+    },
+    {
+      "author_info": {
+        "name": "玲子20:40"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813c001_oUSIvEDAvAzgm28kAalAAPbgqALPiicII5Bws?x-expires=1796587200&x-signature=WWjIWT9LMkktfJfYYnqZTrraE0U%3D&from=2622231899",
+        "id": "7716170590112975654",
+        "link": "snssdk1128://live?room_id=7716170590112975654",
+        "title": "一个开场让你突破个位数"
+      },
+      "statistic_info": {
+        "hot_value": 1823
+      }
+    },
+    {
+      "author_info": {
+        "name": "北碚(小龙＆小幺)（励志版）"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813c001_oEfuIa26BGA4KRAFASL7B7PAFByAFEzcQeeMxI?x-expires=1796587200&x-signature=%2FdzzTQnBxQYPR5qL3HcW0cZEm1s%3D&from=2622231899",
+        "id": "7716159464508541715",
+        "link": "snssdk1128://live?room_id=7716159464508541715",
+        "title": "唱歌治愈"
+      },
+      "statistic_info": {
+        "hot_value": 1802
+      }
+    },
+    {
+      "author_info": {
+        "name": "锦禾电台"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/webcast-cover/7570165823258299199?x-expires=1796587200&x-signature=EiAMXMUuesZw0M4l2XDYT3XrCjs%3D&from=2622231899",
+        "id": "7716177852185529130",
+        "link": "snssdk1128://live?room_id=7716177852185529130",
+        "title": "100万人喜欢的声音"
+      },
+      "statistic_info": {
+        "hot_value": 1777
+      }
+    },
+    {
+      "author_info": {
+        "name": "陈姐：下午7点10直播"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/webcast-cover/7061534416832842534?x-expires=1796587200&x-signature=HWbmnozZq%2FSvK5bvPA%2FA8fwTfNQ%3D&from=2622231899",
+        "id": "7716147422228958002",
+        "link": "snssdk1128://live?room_id=7716147422228958002",
+        "title": "陈姐：下午7点10直播正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 1767
+      }
+    },
+    {
+      "author_info": {
+        "name": "陈兵妈，晚上9点半"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813c000-ce_oAfUA3VExrESdAWpAuAI9FcFXfB2jtAnEDRCwF?x-expires=1796587200&x-signature=SKRJwPUgS1vBxyOllI%2FzK%2BM09N0%3D&from=2622231899",
+        "id": "7716182018932935450",
+        "link": "snssdk1128://live?room_id=7716182018932935450",
+        "title": "欢迎大家走进直播间～"
+      },
+      "statistic_info": {
+        "hot_value": 1761
+      }
+    },
+    {
+      "author_info": {
+        "name": "钢筋狼 （Wolverine）"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/webcast-cover/7701294227363220239?x-expires=1796587200&x-signature=qjAnxgBLFHQJHIJsqUWT0HrS2BQ%3D&from=2622231899",
+        "id": "7716169968020196106",
+        "link": "snssdk1128://live?room_id=7716169968020196106",
+        "title": "门外也能点赞！！新功能~~~"
+      },
+      "statistic_info": {
+        "hot_value": 1756
+      }
+    },
+    {
+      "author_info": {
+        "name": "博博妈咪吖~"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813_oEIPJi1PiUAIJADIsAgI2gGAAPaBAs40WECkA?x-expires=1796587200&x-signature=dwBsBxsyB8zei1dXlLUnlktcKfA%3D&from=2622231899",
+        "id": "7716151939234433802",
+        "link": "snssdk1128://live?room_id=7716151939234433802",
+        "title": "带着一群宝妈做图文带货"
+      },
+      "statistic_info": {
+        "hot_value": 1753
+      }
+    },
+    {
+      "author_info": {
+        "name": "农村老光棍（找女搭档）"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/webcast-cover/7472701052236909364?x-expires=1796587200&x-signature=9WOXzcgcf43%2B0talEVcAFuLb2Do%3D&from=2622231899",
+        "id": "7716182258751015689",
+        "link": "snssdk1128://live?room_id=7716182258751015689",
+        "title": "农村（老光棍）"
+      },
+      "statistic_info": {
+        "hot_value": 1744
+      }
+    },
+    {
+      "author_info": {
+        "name": "河南髙姐21.20首播"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813c000-ce_oMDBfDLoaEGdveAAkdAgeiIWVQId7FrJQAJDHF?x-expires=1796587200&x-signature=yAFHmMyeu8ufTIgsMna0FnDs6Xc%3D&from=2622231899",
+        "id": "7716178202653821715",
+        "link": "snssdk1128://live?room_id=7716178202653821715",
+        "title": "河南髙姐上午9.28首播正在直"
+      },
+      "statistic_info": {
+        "hot_value": 1742
+      }
+    },
+    {
+      "author_info": {
+        "name": "徐歌歌（晚上9点开播）"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/aweme-avatar/mosaic-legacy_26dd20002fb300328e254?x-expires=1796587200&x-signature=H2ClEhiiwumuYpOAiqHK8U6IHew%3D&from=2622231899",
+        "id": "7716174931440683827",
+        "link": "snssdk1128://live?room_id=7716174931440683827",
+        "title": "爱神正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 1707
+      }
+    },
+    {
+      "author_info": {
+        "name": "七宝优选"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/webcast-cover/7357678824131726117?x-expires=1796587200&x-signature=RFGlA%2FR0SiV0iDNhuE9CKjnVFb4%3D&from=2622231899",
+        "id": "7716163052072094474",
+        "link": "snssdk1128://live?room_id=7716163052072094474",
+        "title": "新款上新"
+      },
+      "statistic_info": {
+        "hot_value": 1706
+      }
+    },
+    {
+      "author_info": {
+        "name": "菲宝"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813_485807fd4ac94ccca41314b746cefce0?x-expires=1796587200&x-signature=XcVMgPo4ym6d3oCJkjS%2BPUgdcDw%3D&from=2622231899",
+        "id": "7716178524184333098",
+        "link": "snssdk1128://live?room_id=7716178524184333098",
+        "title": "一切从头开始"
+      },
+      "statistic_info": {
+        "hot_value": 1704
+      }
+    },
+    {
+      "author_info": {
+        "name": "郝姐1（好）21：10"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813c001_o00DfHLjcIGff4AAIqAAeqIEnHQ92iICMARhCI?x-expires=1796587200&x-signature=l7vCdoBGpoTAx1WFAkjvvv4%2Bf3k%3D&from=2622231899",
+        "id": "7716177637747542838",
+        "link": "snssdk1128://live?room_id=7716177637747542838",
+        "title": "郝姐5月20号首播，晚上，9."
+      },
+      "statistic_info": {
+        "hot_value": 1695
+      }
+    },
+    {
+      "author_info": {
+        "name": "子秋"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813c000-ce_oIAEAe8Qo7pQfCyArHDD6IqLn6Y9EHFwA03AgC?x-expires=1796587200&x-signature=exupf0OCzanBVpxSv%2BOsNH%2BfTbU%3D&from=2622231899",
+        "id": "7716161362921392896",
+        "link": "snssdk1128://live?room_id=7716161362921392896",
+        "title": "湖北人气第二名"
+      },
+      "statistic_info": {
+        "hot_value": 1690
+      }
+    },
+    {
+      "author_info": {
+        "name": "沈谧仁mile"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/webcast/6972442250617867021?x-expires=1796587200&x-signature=z4oIR2bfed1fHIt9pNZKh57q01w%3D&from=2622231899",
+        "id": "7716176431117503282",
+        "link": "snssdk1128://live?room_id=7716176431117503282",
+        "title": "沈谧仁mile正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 1661
+      }
+    },
+    {
+      "author_info": {
+        "name": "齐班长"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813_owMRcANnlCqL2ySeDAAlPAIPAAg8bHegt9QIAH?x-expires=1796587200&x-signature=WDd4X1i0MhKiDK8jLHXi%2B9y9jgI%3D&from=2622231899",
+        "id": "7716175272462420745",
+        "link": "snssdk1128://live?room_id=7716175272462420745",
+        "title": "一人一车走天涯"
+      },
+      "statistic_info": {
+        "hot_value": 1657
+      }
+    },
+    {
+      "author_info": {
+        "name": "麦田乡音"
+      },
+      "base_info": {
+        "cover": "https://p3-sign.douyinpic.com/obj/webcast-cover/7532457482283780906?x-expires=1796587200&x-signature=9E7AldH6kMwT%2Fm5jjEnNyFNa9Jc%3D&from=2622231899",
+        "id": "7716135788806998810",
+        "link": "snssdk1128://live?room_id=7716135788806998810",
+        "title": "麦田乡音大戏开播了！"
+      },
+      "statistic_info": {
+        "hot_value": 1655
+      }
+    },
+    {
+      "author_info": {
+        "name": "山花烂漫"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813c000-ce_oshUL0PQiM7nAqmAPbBGiARQn1iWAIJEhaBA2?x-expires=1796587200&x-signature=YEFds4NLIynznlqu5BWh2Hx87XM%3D&from=2622231899",
+        "id": "7716169187857222410",
+        "link": "snssdk1128://live?room_id=7716169187857222410",
+        "title": "@依然正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 1654
+      }
+    },
+    {
+      "author_info": {
+        "name": "梦想21.48"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/webcast-cover/7602540071342246702?x-expires=1796587200&x-signature=5sQLX37F9VLJiVzw%2BCm2wmCRb00%3D&from=2622231899",
+        "id": "7716186986281093929",
+        "link": "snssdk1128://live?room_id=7716186986281093929",
+        "title": "梦想正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 1654
+      }
+    },
+    {
+      "author_info": {
+        "name": "娜小柒"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/webcast-cover/7535103390280420138?x-expires=1796587200&x-signature=UYOeIVgZqGSquTejEwt752aJw8s%3D&from=2622231899",
+        "id": "7716175146545810216",
+        "link": "snssdk1128://live?room_id=7716175146545810216",
+        "title": "累了一天？进来歇会儿，好听的歌陪你放松~"
+      },
+      "statistic_info": {
+        "hot_value": 1649
+      }
+    },
+    {
+      "author_info": {
+        "name": "玲玲🍀"
+      },
+      "base_info": {
+        "cover": "https://p3-sign.douyinpic.com/obj/webcast-cover/7649379582184819498?x-expires=1796587200&x-signature=iD3NbgU%2BAh4YYsXx5uIOqYkrOTU%3D&from=2622231899",
+        "id": "7716176651201039119",
+        "link": "snssdk1128://live?room_id=7716176651201039119",
+        "title": "笑口常开 好彩自然来🍀"
+      },
+      "statistic_info": {
+        "hot_value": 1634
+      }
+    },
+    {
+      "author_info": {
+        "name": "家多福《冲刺十万粉》"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813c000-ce_osIIk8ieQxhBQcEFGg5GeJk7nvALAAHgAeRVg9?x-expires=1796587200&x-signature=7Gzu8LhZpG0ZXcoNWhfu6LNJ568%3D&from=2622231899",
+        "id": "7716184878341278490",
+        "link": "snssdk1128://live?room_id=7716184878341278490",
+        "title": "这个摔跤真有意思"
+      },
+      "statistic_info": {
+        "hot_value": 1632
+      }
+    },
+    {
+      "author_info": {
+        "name": "玉姐晚上21点18开播"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/webcast-cover/7590321276686699291?x-expires=1796587200&x-signature=ezQRtPyJqZi7DM783NM8xhaycuo%3D&from=2622231899",
+        "id": "7716179687549963017",
+        "link": "snssdk1128://live?room_id=7716179687549963017",
+        "title": "进来瞧瞧直播间在干啥～"
+      },
+      "statistic_info": {
+        "hot_value": 1628
+      }
+    },
+    {
+      "author_info": {
+        "name": "欢乐歌21：20"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/webcast-cover/7576020467842796334?x-expires=1796587200&x-signature=Kt0rsqL8mYPeHteT6XSXNk4%2FB%2FM%3D&from=2622231899",
+        "id": "7716182636611308298",
+        "link": "snssdk1128://live?room_id=7716182636611308298",
+        "title": "三娃宝爸兼职带货赚零花钱"
+      },
+      "statistic_info": {
+        "hot_value": 1612
+      }
+    },
+    {
+      "author_info": {
+        "name": "0818（晚上八点）"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/webcast-cover/7695378772439993139?x-expires=1796587200&x-signature=sMgCo8qpXnxrqEOPFB202xyIgaA%3D&from=2622231899",
+        "id": "7716159366600084266",
+        "link": "snssdk1128://live?room_id=7716159366600084266",
+        "title": "0818（晚上八点）正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 1602
+      }
+    },
+    {
+      "author_info": {
+        "name": "唐敏姐"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813c000-ce_oEFJncMPXAFDbyvoA7MsAE6BYfeIQ8A8gT8CeQ?x-expires=1796587200&x-signature=yh2n5Vc2IFeGpn%2FpcXLPrgrI%2BLc%3D&from=2622231899",
+        "id": "7716169377826573075",
+        "link": "snssdk1128://live?room_id=7716169377826573075",
+        "title": "唐敏姐正在开播欢迎大家来到直播"
+      },
+      "statistic_info": {
+        "hot_value": 1596
+      }
+    },
+    {
+      "author_info": {
+        "name": "心妍FM🎙️⁶⁰⁷"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/webcast-cover/7653867681808255780?x-expires=1796587200&x-signature=gFtLUVrHiuj2O8ymaqg1s05NZmw%3D&from=2622231899",
+        "id": "7716151916988042026",
+        "link": "snssdk1128://live?room_id=7716151916988042026",
+        "title": "70 80怀旧老歌｜听一首老歌，回忆一段往事"
+      },
+      "statistic_info": {
+        "hot_value": 1588
+      }
+    },
+    {
+      "author_info": {
+        "name": "月季"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/aweme-avatar/tos-cn-avt-0015_4f2a6ef73476de3db2d1b66f9ecfdbcd?x-expires=1796587200&x-signature=V9%2Ba84plAwNJzF7gBWorrIbgb8Q%3D&from=2622231899",
+        "id": "7716182288549006106",
+        "link": "snssdk1128://live?room_id=7716182288549006106",
+        "title": "舞蹈演绎"
+      },
+      "statistic_info": {
+        "hot_value": 1586
+      }
+    },
+    {
+      "author_info": {
+        "name": "帆帆🎤首播21：50"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/webcast-cover/7401872635883391744?x-expires=1796587200&x-signature=S8cp5FrDh6ZZvFbZDA2N0xRVOwo%3D&from=2622231899",
+        "id": "7716186623521557284",
+        "link": "snssdk1128://live?room_id=7716186623521557284",
+        "title": "首播第一天这么多人"
+      },
+      "statistic_info": {
+        "hot_value": 1581
+      }
+    },
+    {
+      "author_info": {
+        "name": "糖妹妹20:30（中江⭕️)"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/webcast-cover/7657935969244433187?x-expires=1796587200&x-signature=y3OXE1xuu8SWzVoz486P4jDZ1YA%3D&from=2622231899",
+        "id": "7716169894626085642",
+        "link": "snssdk1128://live?room_id=7716169894626085642",
+        "title": "跟着中江小妹师父混中江圈⭕️…"
+      },
+      "statistic_info": {
+        "hot_value": 1570
+      }
+    },
+    {
+      "author_info": {
+        "name": "莉姐（晚21：10）"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/webcast-cover/7699106449146121023?x-expires=1796587200&x-signature=uosjfGfZTHElblQAQBQXQEkwtVo%3D&from=2622231899",
+        "id": "7716180082179623715",
+        "link": "snssdk1128://live?room_id=7716180082179623715",
+        "title": "莉姐创业，聊天主播"
+      },
+      "statistic_info": {
+        "hot_value": 1564
+      }
+    },
+    {
+      "author_info": {
+        "name": "熊素芳20:30直播周六休息（盖氏家族北"
+      },
+      "base_info": {
+        "cover": "https://p3-sign.douyinpic.com/obj/910b002bc933425f76c8?x-expires=1796587200&x-signature=0AX0TTq%2FT%2FFTDFOtx%2BS7P6%2B0A0I%3D&from=2622231899",
+        "id": "7716166638580730634",
+        "link": "snssdk1128://live?room_id=7716166638580730634",
+        "title": "熊素芳正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 1561
+      }
+    },
+    {
+      "author_info": {
+        "name": "璐璐老师（竹笛）⁹²⁶⁶"
+      },
+      "base_info": {
+        "cover": "https://p3-sign.douyinpic.com/obj/aweme-avatar/tos-cn-avt-0015_91f7fe1b19acd1e7fb45df8ef7b94f11?x-expires=1796587200&x-signature=S460nIrj6xMOb9Nol7su2r3xcBk%3D&from=2622231899",
+        "id": "7716173319669599026",
+        "link": "snssdk1128://live?room_id=7716173319669599026",
+        "title": "吹的真好看"
+      },
+      "statistic_info": {
+        "hot_value": 1556
+      }
+    },
+    {
+      "author_info": {
+        "name": "猫咪（四川不服后羿）"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/webcast-cover/7684825720048290602?x-expires=1796587200&x-signature=JgWNl8t67wPRqAB8g%2B8kOcjq%2BCU%3D&from=2622231899",
+        "id": "7716133904704752447",
+        "link": "snssdk1128://live?room_id=7716133904704752447",
+        "title": "川渝女后羿不服来战"
+      },
+      "statistic_info": {
+        "hot_value": 1516
+      }
+    },
+    {
+      "author_info": {
+        "name": "鹿漫漫"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/webcast-cover/7695684308299877129?x-expires=1796587200&x-signature=swYAFr3Ax462Dwqc14OuApqIlpA%3D&from=2622231899",
+        "id": "7716183117302762250",
+        "link": "snssdk1128://live?room_id=7716183117302762250",
+        "title": "等不散的宴席"
+      },
+      "statistic_info": {
+        "hot_value": 1516
+      }
+    },
+    {
+      "author_info": {
+        "name": "赵徵羽"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/webcast-cover/7475310505012366119?x-expires=1796587200&x-signature=JpPEaSu%2FQnjSfHtu8eeE4VXHPxY%3D&from=2622231899",
+        "id": "7716187707802077952",
+        "link": "snssdk1128://live?room_id=7716187707802077952",
+        "title": "《小镇烟雨》"
+      },
+      "statistic_info": {
+        "hot_value": 1516
+      }
+    },
+    {
+      "author_info": {
+        "name": "言一💫 ʸ"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/webcast-cover/7566528388438018867?x-expires=1796587200&x-signature=98QtZ%2FfpsAQWKn%2BAi%2BkstHasXn0%3D&from=2622231899",
+        "id": "7716187661585042216",
+        "link": "snssdk1128://live?room_id=7716187661585042216",
+        "title": "不止是帧帧瞬间"
+      },
+      "statistic_info": {
+        "hot_value": 1500
+      }
+    },
+    {
+      "author_info": {
+        "name": "宝宝青🍀"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/webcast-cover/7289362815793056569?x-expires=1796587200&x-signature=Ls07CwTpUACfQUj2daj9Ro2tkPA%3D&from=2622231899",
+        "id": "7716115050449046307",
+        "link": "snssdk1128://live?room_id=7716115050449046307",
+        "title": "希望你喜欢我的歌"
+      },
+      "statistic_info": {
+        "hot_value": 1500
+      }
+    },
+    {
+      "author_info": {
+        "name": "小露🎤"
+      },
+      "base_info": {
+        "cover": "https://p3-sign.douyinpic.com/obj/webcast-cover/7684964373941029672?x-expires=1796587200&x-signature=Ju39GnXtCn0hm%2BSPOgCSkBtgUsg%3D&from=2622231899",
+        "id": "7716181738942515968",
+        "link": "snssdk1128://live?room_id=7716181738942515968",
+        "title": "歌老了，哥也老了"
+      },
+      "statistic_info": {
+        "hot_value": 1500
+      }
+    },
+    {
+      "author_info": {
+        "name": "远浪🌻FM"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/webcast-cover/7697249925599562523?x-expires=1796587200&x-signature=J4EiIEQ8XvylAsccQC3pn%2FLOZ4Y%3D&from=2622231899",
+        "id": "7716183957855226662",
+        "link": "snssdk1128://live?room_id=7716183957855226662",
+        "title": "你搞不定的那个人是什么星座？"
+      },
+      "statistic_info": {
+        "hot_value": 1483
+      }
+    },
+    {
+      "author_info": {
+        "name": "爱存姐20:10"
+      },
+      "base_info": {
+        "cover": "https://p3-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813c000-ce_oEf9IAPda3otFA5nRWCEQfRJwAF9EpA5srDoAE?x-expires=1796587200&x-signature=mApxgiqS8PYjwbkOMwcLIuOojUY%3D&from=2622231899",
+        "id": "7716162392467884815",
+        "link": "snssdk1128://live?room_id=7716162392467884815",
+        "title": "爱存姐正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 1481
+      }
+    },
+    {
+      "author_info": {
+        "name": "毕沙哥"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/aweme-avatar/douyin-user-image-file_f7828c108c0a4c077b0720909f4eeba5?x-expires=1796587200&x-signature=rG3HqRrfYHHS1ttjpQx2%2F4hXDWM%3D&from=2622231899",
+        "id": "7716182769293904674",
+        "link": "snssdk1128://live?room_id=7716182769293904674",
+        "title": "播普通人怎么做抖音"
+      },
+      "statistic_info": {
+        "hot_value": 1477
+      }
+    },
+    {
+      "author_info": {
+        "name": "婉晴粤语怀旧音乐⁰¹"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/webcast-cover/7628314478060407567?x-expires=1796587200&x-signature=GkOtayOnkER%2BpeKnqNkOl8sE5YI%3D&from=2622231899",
+        "id": "7716167879112133391",
+        "link": "snssdk1128://live?room_id=7716167879112133391",
+        "title": "用经典旋律，温暖你的灵魂jjj"
+      },
+      "statistic_info": {
+        "hot_value": 1466
+      }
+    },
+    {
+      "author_info": {
+        "name": "迪迪薇"
+      },
+      "base_info": {
+        "cover": "https://p3-sign.douyinpic.com/obj/aweme-avatar/douyin-user-image-file_5a1cc0e2b594f289bb0d4453b2c72272?x-expires=1796587200&x-signature=vEX0a%2FXZAdeGK2ItEfRPMCzdkMo%3D&from=2622231899",
+        "id": "7716188126909106978",
+        "link": "snssdk1128://live?room_id=7716188126909106978",
+        "title": "圈"
+      },
+      "statistic_info": {
+        "hot_value": 1462
+      }
+    },
+    {
+      "author_info": {
+        "name": "三妺，晚上8:20"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813c001_oQNIg7NEAZAJALqfKFidAdEA2Dsxf0AF9ACcAN?x-expires=1796587200&x-signature=cIhwtcp0cAXRTomLDZ0fy5VIxWw%3D&from=2622231899",
+        "id": "7716161302674410275",
+        "link": "snssdk1128://live?room_id=7716161302674410275",
+        "title": "三妺，晚上8:20正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 1462
+      }
+    },
+    {
+      "author_info": {
+        "name": "进哥"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/webcast-cover/7633510862120028938?x-expires=1796587200&x-signature=3Jf31cMih3mhdoI7Clox7OuN%2BZs%3D&from=2622231899",
+        "id": "7716172063588764425",
+        "link": "snssdk1128://live?room_id=7716172063588764425",
+        "title": "停播多日，今晚回归，进来聊聊"
+      },
+      "statistic_info": {
+        "hot_value": 1458
+      }
+    },
+    {
+      "author_info": {
+        "name": "军嫂18：30"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/aweme-avatar/douyin-user-file_2e609369a83591c85f769da852a4ba88?x-expires=1796587200&x-signature=v5hntamv7wi2aRKFfYYdnql%2Bu4o%3D&from=2622231899",
+        "id": "7716135180200954624",
+        "link": "snssdk1128://live?room_id=7716135180200954624",
+        "title": "军嫂晚6：30正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 1447
+      }
+    },
+    {
+      "author_info": {
+        "name": "阿容传统蒙医"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/webcast-cover/7329000004591520552?x-expires=1796587200&x-signature=qIV2VQY7hS8cIGFOmw%2FGXqfLG60%3D&from=2622231899",
+        "id": "7716182189318212379",
+        "link": "snssdk1128://live?room_id=7716182189318212379",
+        "title": "阿荣姐正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 1446
+      }
+    },
+    {
+      "author_info": {
+        "name": "𝑇.拾伍ᵂ🍓"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/aweme-avatar/tos-cn-avt-0015_73267f10fb24c2c1a6e6dd1b71c7ae12?x-expires=1796587200&x-signature=Z4UeaWmjdlFqsXwb89on0MFtLX8%3D&from=2622231899",
+        "id": "7716183083728669480",
+        "link": "snssdk1128://live?room_id=7716183083728669480",
+        "title": "扣草莓籽那小子"
+      },
+      "statistic_info": {
+        "hot_value": 1438
+      }
+    },
+    {
+      "author_info": {
+        "name": "《交通故事会》直播号"
+      },
+      "base_info": {
+        "cover": "https://p3-sign.douyinpic.com/obj/webcast-cover/7654576911360052031?x-expires=1796587200&x-signature=1whVHsTSL4GMTK79xcNlbUgDz%2BY%3D&from=2622231899",
+        "id": "7716159518704323337",
+        "link": "snssdk1128://live?room_id=7716159518704323337",
+        "title": "以案为鉴，向安而行！"
+      },
+      "statistic_info": {
+        "hot_value": 1437
+      }
+    },
+    {
+      "author_info": {
+        "name": "景尧🎤（伤感情歌）"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/webcast-cover/7649621183020108579?x-expires=1796587200&x-signature=kBQ8w0dPXlN3IKXNplVWHqtKvtk%3D&from=2622231899",
+        "id": "7716178561131940658",
+        "link": "snssdk1128://live?room_id=7716178561131940658",
+        "title": "总有一首歌触动你的心弦...."
+      },
+      "statistic_info": {
+        "hot_value": 1404
+      }
+    },
+    {
+      "author_info": {
+        "name": "映姐姐吉祥公益团队星期天晚8.10开播"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/webcast-cover/tos-cn-i-0813_693202dd6d7843c09a2a0e184f0e0ca6?x-expires=1796587200&x-signature=kmNWtOUUN3R%2FneJM2pP75I4Kvg0%3D&from=2622231899",
+        "id": "7716161742509706011",
+        "link": "snssdk1128://live?room_id=7716161742509706011",
+        "title": "杨映姐晚8.30星期一二三四至星期天开播正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 1398
+      }
+    },
+    {
+      "author_info": {
+        "name": "张青"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/webcast-cover/7233469829926390539?x-expires=1796587200&x-signature=BqvKCP9GUfjWMwbnQEHnCW83BJk%3D&from=2622231899",
+        "id": "7716152180542737193",
+        "link": "snssdk1128://live?room_id=7716152180542737193",
+        "title": "张青正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 1384
+      }
+    },
+    {
+      "author_info": {
+        "name": "农村一哥晚上20：18"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/webcast-cover/7622917157420059428?x-expires=1796587200&x-signature=lJ4vwVCyKl8qN81gLKYh%2F7GWvN8%3D&from=2622231899",
+        "id": "7716163306419669794",
+        "link": "snssdk1128://live?room_id=7716163306419669794",
+        "title": "来自重庆九龙坡区吹笛子搞笑唠"
+      },
+      "statistic_info": {
+        "hot_value": 1363
+      }
+    },
+    {
+      "author_info": {
+        "name": "呛口小辣椒🌶️"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/aweme-avatar/tos-cn-avt-0015_7b225255ff55ad7c22fe3c09cbbdb123?x-expires=1796587200&x-signature=6P8EhxbRzDGcV1%2FVzVkmVh7gnE0%3D&from=2622231899",
+        "id": "7716165409107479346",
+        "link": "snssdk1128://live?room_id=7716165409107479346",
+        "title": "一起低电量聊天吧！"
+      },
+      "statistic_info": {
+        "hot_value": 1356
+      }
+    },
+    {
+      "author_info": {
+        "name": "蔡菜21:10"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813c000-ce_oEIDp2A19RRbAC8zGFdEDFAAEDo1ZeAEvwfF9t?x-expires=1796587200&x-signature=d%2BBuGty4tM6x%2FO8NSTx60yrIETY%3D&from=2622231899",
+        "id": "7716177477302897427",
+        "link": "snssdk1128://live?room_id=7716177477302897427",
+        "title": "蔡菜 21:10开播正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 1355
+      }
+    },
+    {
+      "author_info": {
+        "name": "意亮⁸¹³"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/webcast-cover/7340281367815064357?x-expires=1796587200&x-signature=tcxU1feMAIKTnNVE%2BTU%2FkdKVs24%3D&from=2622231899",
+        "id": "7716177821923625769",
+        "link": "snssdk1128://live?room_id=7716177821923625769",
+        "title": "愿你被温柔以待"
+      },
+      "statistic_info": {
+        "hot_value": 1350
+      }
+    },
+    {
+      "author_info": {
+        "name": "滕老头21:10"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813c000-ce_oQg98vEFJA7pVfeMAOzFT0wIDfAcFEAhXEAp0Q?x-expires=1796587200&x-signature=a9PFMG6dR%2Bdo5q4Fn8xLTWjxDCA%3D&from=2622231899",
+        "id": "7716176104911391515",
+        "link": "snssdk1128://live?room_id=7716176104911391515",
+        "title": "滕老头：（上午7.10首播）正"
+      },
+      "statistic_info": {
+        "hot_value": 1342
+      }
+    },
+    {
+      "author_info": {
+        "name": "雨飞💫（晚9:30）"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/webcast-cover/7667124608626821938?x-expires=1796587200&x-signature=GAbAY%2Fk%2BxidjJ9EXdpLcS4InS%2Bs%3D&from=2622231899",
+        "id": "7716175323271842603",
+        "link": "snssdk1128://live?room_id=7716175323271842603",
+        "title": "声落如雨，温柔予你"
+      },
+      "statistic_info": {
+        "hot_value": 1339
+      }
+    },
+    {
+      "author_info": {
+        "name": "花语人生：晚9:10"
+      },
+      "base_info": {
+        "cover": "https://p3-sign.douyinpic.com/obj/webcast/6881870374733089548?x-expires=1796587200&x-signature=Ss3p7RZZZQnhu9XsOEO4x%2F5%2BidE%3D&from=2622231899",
+        "id": "7716177392133245759",
+        "link": "snssdk1128://live?room_id=7716177392133245759",
+        "title": "花语人生正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 1336
+      }
+    },
+    {
+      "author_info": {
+        "name": "金玥玥𝔜ᵘᵉ🎤"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/webcast-cover/7508756491097672500?x-expires=1796587200&x-signature=HNcmqsn2unevTWyUgh9rsNJe%2FiY%3D&from=2622231899",
+        "id": "7716171102095100681",
+        "link": "snssdk1128://live?room_id=7716171102095100681",
+        "title": "弱水三千只取一瓢饮"
+      },
+      "statistic_info": {
+        "hot_value": 1332
+      }
+    },
+    {
+      "author_info": {
+        "name": "连子"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/8d6a0027c092c5497f2e?x-expires=1796587200&x-signature=V4ltXu4eoOsifdU5tF2QOfmOIoA%3D&from=2622231899",
+        "id": "7716174827383786266",
+        "link": "snssdk1128://live?room_id=7716174827383786266",
+        "title": "喜欢唱歌，请大家多多支持"
+      },
+      "statistic_info": {
+        "hot_value": 1332
+      }
+    },
+    {
+      "author_info": {
+        "name": "圆梦晚上9点20"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/webcast-cover/7596594574731168558?x-expires=1796587200&x-signature=HttwRbs1nQroqsE9dVys4YnoWCE%3D&from=2622231899",
+        "id": "7716179724637080335",
+        "link": "snssdk1128://live?room_id=7716179724637080335",
+        "title": "很高兴以识大家认识你"
+      },
+      "statistic_info": {
+        "hot_value": 1330
+      }
+    },
+    {
+      "author_info": {
+        "name": "罗三姐.晚上21.10开播"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/webcast-cover/7594452236739316518?x-expires=1796587200&x-signature=vXU8FeVAX0jni3xCDahpSb2R3bc%3D&from=2622231899",
+        "id": "7716179400903133971",
+        "link": "snssdk1128://live?room_id=7716179400903133971",
+        "title": "罗三姐"
+      },
+      "statistic_info": {
+        "hot_value": 1325
+      }
+    },
+    {
+      "author_info": {
+        "name": "豫戏缘鹏（招学员）"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/webcast-cover/7494908954489867027?x-expires=1796587200&x-signature=UT1cK3Dr%2Bm9iaopR7sdFrTv5SQ8%3D&from=2622231899",
+        "id": "7716144043834870543",
+        "link": "snssdk1128://live?room_id=7716144043834870543",
+        "title": "豫戏缘鹏（招学员）正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 1316
+      }
+    },
+    {
+      "author_info": {
+        "name": "笨笨"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/aweme-avatar/tos-cn-avt-0015_ceb60280648dd07081129560ad817a7d?x-expires=1796587200&x-signature=mwfER7m03Lob0Ndu4q7aiLoQJmI%3D&from=2622231899",
+        "id": "7716164815361837858",
+        "link": "snssdk1128://live?room_id=7716164815361837858",
+        "title": "老歌随心唱，氛围超轻松"
+      },
+      "statistic_info": {
+        "hot_value": 1313
+      }
+    },
+    {
+      "author_info": {
+        "name": "小林子 21:40"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/webcast-cover/7710616132843293466?x-expires=1796587200&x-signature=aT%2ByK2VPFwfqxK6Mc3Z1YOfOa9Q%3D&from=2622231899",
+        "id": "7716185763138210611",
+        "link": "snssdk1128://live?room_id=7716185763138210611",
+        "title": "混中江⭕不亏播了"
+      },
+      "statistic_info": {
+        "hot_value": 1308
+      }
+    },
+    {
+      "author_info": {
+        "name": "晴空音乐FM"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/webcast-cover/7586521862610438966?x-expires=1796587200&x-signature=RjqJ4cMWWXCtS8zIGSQZ81lwDaw%3D&from=2622231899",
+        "id": "7716182652272904996",
+        "link": "snssdk1128://live?room_id=7716182652272904996",
+        "title": "终于刷到一个真正的音乐电台了"
+      },
+      "statistic_info": {
+        "hot_value": 1308
+      }
+    },
+    {
+      "author_info": {
+        "name": "遇见电台⁹⁷⁷🎙️"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/webcast-cover/7704900070630099762?x-expires=1796587200&x-signature=9MRoDF4pENZHumUlwOdK70Gdaps%3D&from=2622231899",
+        "id": "7716175860671335210",
+        "link": "snssdk1128://live?room_id=7716175860671335210",
+        "title": "遇见电台⁹⁷⁷?…正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 1308
+      }
+    },
+    {
+      "author_info": {
+        "name": "1516"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/webcast-cover/7699100476679686946?x-expires=1796587200&x-signature=DJK8R87G2OI4ScyWv0a0NGWnmk0%3D&from=2622231899",
+        "id": "7716170487023045418",
+        "link": "snssdk1128://live?room_id=7716170487023045418",
+        "title": "上天安排的最大嘛！"
+      },
+      "statistic_info": {
+        "hot_value": 1307
+      }
+    },
+    {
+      "author_info": {
+        "name": "①陈人青:晚上20:10点直播"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813_ocInk5ALbfFbAC6abW9Ag5AADDN0laAEngbe9v?x-expires=1796587200&x-signature=OdamMdbjm%2Fr6G6YSSbFgsFrXYpc%3D&from=2622231899",
+        "id": "7716161538389822223",
+        "link": "snssdk1128://live?room_id=7716161538389822223",
+        "title": "①陈人青:晚上2…正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 1305
+      }
+    },
+    {
+      "author_info": {
+        "name": "乐观，晚上九点十分开播"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/webcast-cover/tos-cn-i-0813_781d46193e6d4b18937fd1809bceb954?x-expires=1796587200&x-signature=uBobBQIoR835DEnKoAi0wRkQ3nA%3D&from=2622231899",
+        "id": "7716177701995842331",
+        "link": "snssdk1128://live?room_id=7716177701995842331",
+        "title": "用户23...正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 1303
+      }
+    },
+    {
+      "author_info": {
+        "name": "汪发美（晚上9:10分开播）"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813_oIqDIKSAADEqkgAAC2fCfFYgzADSFQ7A9WZCHA?x-expires=1796587200&x-signature=6i91zDqAwpuH704XoOEWCu4rw0U%3D&from=2622231899",
+        "id": "7716177521294936859",
+        "link": "snssdk1128://live?room_id=7716177521294936859",
+        "title": "汪发美正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 1301
+      }
+    },
+    {
+      "author_info": {
+        "name": "彩姐，晚上9点半"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/webcast-cover/7575060315977747210?x-expires=1796587200&x-signature=VQhgL1a8J4Qii0Pg3xMGOsZVYK8%3D&from=2622231899",
+        "id": "7716179865929665316",
+        "link": "snssdk1128://live?room_id=7716179865929665316",
+        "title": "彩姐，晚上9点半…正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 1299
+      }
+    },
+    {
+      "author_info": {
+        "name": "天天好运晚上9点10分"
+      },
+      "base_info": {
+        "cover": "https://p5-sign.douyinpic.com/obj/webcast-cover/7704672019379391247?x-expires=1796587200&x-signature=%2FZVoL2BbejWCCbDJ5me7HYNuhSQ%3D&from=2622231899",
+        "id": "7716177578345171747",
+        "link": "snssdk1128://live?room_id=7716177578345171747",
+        "title": "辰辰奶奶晚上9，…正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 1298
+      }
+    },
+    {
+      "author_info": {
+        "name": "小罐"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/webcast-cover/7698965690040847147?x-expires=1796587200&x-signature=HnvwLgikSSz4Ajsf%2BMjPLWQt9NI%3D&from=2622231899",
+        "id": "7716142818065959695",
+        "link": "snssdk1128://live?room_id=7716142818065959695",
+        "title": "破罐子破摔"
+      },
+      "statistic_info": {
+        "hot_value": 1296
+      }
+    },
+    {
+      "author_info": {
+        "name": "艳姐。晚上9:18开播"
+      },
+      "base_info": {
+        "cover": "https://p11-sign.douyinpic.com/obj/webcast-cover/7653092303715863342?x-expires=1796587200&x-signature=Toh4YImhafsZCu%2FqvWgo1yxv0R8%3D&from=2622231899",
+        "id": "7716179270350981926",
+        "link": "snssdk1128://live?room_id=7716179270350981926",
+        "title": "艳姐。晚上9:1…正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 1289
+      }
+    },
+    {
+      "author_info": {
+        "name": "许老师🌈（手舞教学）"
+      },
+      "base_info": {
+        "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/obj/webcast-cover/7422603387240876810?x-expires=1796587200&x-signature=6v7CtrithWZGsxR%2Bc%2FiKR92oDCA%3D&from=2622231899",
+        "id": "7716159028145048361",
+        "link": "snssdk1128://live?room_id=7716159028145048361",
+        "title": "手势舞"
+      },
+      "statistic_info": {
+        "hot_value": 1288
+      }
+    },
+    {
+      "author_info": {
+        "name": "咕哒子(首播20:33)"
+      },
+      "base_info": {
+        "cover": "https://p26-sign.douyinpic.com/obj/aweme-avatar/tos-cn-i-0813c000-ce_ocQAelBPfpwAOAagusgAFLIMewGBmeA6meEf9x?x-expires=1796587200&x-signature=e7ZAZyWEd%2FzjvriwPaDuFLTrgNA%3D&from=2622231899",
+        "id": "7716168328994720512",
+        "link": "snssdk1128://live?room_id=7716168328994720512",
+        "title": "咕哒子(涨粉中)正在直播"
+      },
+      "statistic_info": {
+        "hot_value": 1287
+      }
+    }
+  ],
+  "status_code": 0,
+  "status_msg": ""
+}
